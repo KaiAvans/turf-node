@@ -1,0 +1,1713 @@
+{
+ "crs": "EPSG:28992",
+ "origin_rd": [
+  112659.039,
+  400125.001
+ ],
+ "radius_m": 5000.0,
+ "chunk_size_m": 1000.0,
+ "up_axis": "Y",
+ "axes_note": "x = RD east - origin_x, y = height in metres NAP, z = -(RD north - origin_y)",
+ "lines_format": "float32 little-endian, 6 floats per segment (x1 y1 z1 x2 y2 z2), glTF Y-up",
+ "materials": [
+  "bld_roof",
+  "bld_wall",
+  "parking",
+  "path",
+  "rail",
+  "road",
+  "road_other"
+ ],
+ "lod_near": "2.2",
+ "lod_far": "1.2",
+ "near_radius_m": 1500.0,
+ "terrain_median_nap": 3.046667475382486,
+ "chunks": [
+  {
+   "id": "chunk_-5_-4",
+   "ix": -5,
+   "iy": -4,
+   "bounds": [
+    -5000.0,
+    -4000.0,
+    -4000.0,
+    -3000.0
+   ],
+   "building_faces": 0,
+   "road_faces": 0
+  },
+  {
+   "id": "chunk_-5_-3",
+   "ix": -5,
+   "iy": -3,
+   "bounds": [
+    -5000.0,
+    -3000.0,
+    -4000.0,
+    -2000.0
+   ],
+   "building_faces": 63,
+   "road_faces": 244,
+   "glb": "chunk_-5_-3.glb",
+   "building_lines": "chunk_-5_-3.bld.lines.bin",
+   "building_line_segments": 163,
+   "road_lines": "chunk_-5_-3.road.lines.bin",
+   "road_line_segments": 255
+  },
+  {
+   "id": "chunk_-5_-2",
+   "ix": -5,
+   "iy": -2,
+   "bounds": [
+    -5000.0,
+    -2000.0,
+    -4000.0,
+    -1000.0
+   ],
+   "building_faces": 733,
+   "road_faces": 3097,
+   "glb": "chunk_-5_-2.glb",
+   "building_lines": "chunk_-5_-2.bld.lines.bin",
+   "building_line_segments": 1877,
+   "road_lines": "chunk_-5_-2.road.lines.bin",
+   "road_line_segments": 2889
+  },
+  {
+   "id": "chunk_-5_-1",
+   "ix": -5,
+   "iy": -1,
+   "bounds": [
+    -5000.0,
+    -1000.0,
+    -4000.0,
+    0.0
+   ],
+   "building_faces": 1711,
+   "road_faces": 3279,
+   "glb": "chunk_-5_-1.glb",
+   "building_lines": "chunk_-5_-1.bld.lines.bin",
+   "building_line_segments": 4517,
+   "road_lines": "chunk_-5_-1.road.lines.bin",
+   "road_line_segments": 3184
+  },
+  {
+   "id": "chunk_-5_0",
+   "ix": -5,
+   "iy": 0,
+   "bounds": [
+    -5000.0,
+    0.0,
+    -4000.0,
+    1000.0
+   ],
+   "building_faces": 16547,
+   "road_faces": 14538,
+   "glb": "chunk_-5_0.glb",
+   "building_lines": "chunk_-5_0.bld.lines.bin",
+   "building_line_segments": 43019,
+   "road_lines": "chunk_-5_0.road.lines.bin",
+   "road_line_segments": 11395
+  },
+  {
+   "id": "chunk_-5_1",
+   "ix": -5,
+   "iy": 1,
+   "bounds": [
+    -5000.0,
+    1000.0,
+    -4000.0,
+    2000.0
+   ],
+   "building_faces": 21207,
+   "road_faces": 20957,
+   "glb": "chunk_-5_1.glb",
+   "building_lines": "chunk_-5_1.bld.lines.bin",
+   "building_line_segments": 55233,
+   "road_lines": "chunk_-5_1.road.lines.bin",
+   "road_line_segments": 16649
+  },
+  {
+   "id": "chunk_-5_2",
+   "ix": -5,
+   "iy": 2,
+   "bounds": [
+    -5000.0,
+    2000.0,
+    -4000.0,
+    3000.0
+   ],
+   "building_faces": 4295,
+   "road_faces": 4332,
+   "glb": "chunk_-5_2.glb",
+   "building_lines": "chunk_-5_2.bld.lines.bin",
+   "building_line_segments": 11127,
+   "road_lines": "chunk_-5_2.road.lines.bin",
+   "road_line_segments": 3450
+  },
+  {
+   "id": "chunk_-5_3",
+   "ix": -5,
+   "iy": 3,
+   "bounds": [
+    -5000.0,
+    3000.0,
+    -4000.0,
+    4000.0
+   ],
+   "building_faces": 0,
+   "road_faces": 0
+  },
+  {
+   "id": "chunk_-4_-5",
+   "ix": -4,
+   "iy": -5,
+   "bounds": [
+    -4000.0,
+    -5000.0,
+    -3000.0,
+    -4000.0
+   ],
+   "building_faces": 0,
+   "road_faces": 0
+  },
+  {
+   "id": "chunk_-4_-4",
+   "ix": -4,
+   "iy": -4,
+   "bounds": [
+    -4000.0,
+    -4000.0,
+    -3000.0,
+    -3000.0
+   ],
+   "building_faces": 976,
+   "road_faces": 2522,
+   "glb": "chunk_-4_-4.glb",
+   "building_lines": "chunk_-4_-4.bld.lines.bin",
+   "building_line_segments": 2565,
+   "road_lines": "chunk_-4_-4.road.lines.bin",
+   "road_line_segments": 2292
+  },
+  {
+   "id": "chunk_-4_-3",
+   "ix": -4,
+   "iy": -3,
+   "bounds": [
+    -4000.0,
+    -3000.0,
+    -3000.0,
+    -2000.0
+   ],
+   "building_faces": 422,
+   "road_faces": 2611,
+   "glb": "chunk_-4_-3.glb",
+   "building_lines": "chunk_-4_-3.bld.lines.bin",
+   "building_line_segments": 1104,
+   "road_lines": "chunk_-4_-3.road.lines.bin",
+   "road_line_segments": 2605
+  },
+  {
+   "id": "chunk_-4_-2",
+   "ix": -4,
+   "iy": -2,
+   "bounds": [
+    -4000.0,
+    -2000.0,
+    -3000.0,
+    -1000.0
+   ],
+   "building_faces": 2897,
+   "road_faces": 10970,
+   "glb": "chunk_-4_-2.glb",
+   "building_lines": "chunk_-4_-2.bld.lines.bin",
+   "building_line_segments": 7602,
+   "road_lines": "chunk_-4_-2.road.lines.bin",
+   "road_line_segments": 9656
+  },
+  {
+   "id": "chunk_-4_-1",
+   "ix": -4,
+   "iy": -1,
+   "bounds": [
+    -4000.0,
+    -1000.0,
+    -3000.0,
+    0.0
+   ],
+   "building_faces": 760,
+   "road_faces": 13999,
+   "glb": "chunk_-4_-1.glb",
+   "building_lines": "chunk_-4_-1.bld.lines.bin",
+   "building_line_segments": 1959,
+   "road_lines": "chunk_-4_-1.road.lines.bin",
+   "road_line_segments": 12008
+  },
+  {
+   "id": "chunk_-4_0",
+   "ix": -4,
+   "iy": 0,
+   "bounds": [
+    -4000.0,
+    0.0,
+    -3000.0,
+    1000.0
+   ],
+   "building_faces": 6340,
+   "road_faces": 10566,
+   "glb": "chunk_-4_0.glb",
+   "building_lines": "chunk_-4_0.bld.lines.bin",
+   "building_line_segments": 16303,
+   "road_lines": "chunk_-4_0.road.lines.bin",
+   "road_line_segments": 9303
+  },
+  {
+   "id": "chunk_-4_1",
+   "ix": -4,
+   "iy": 1,
+   "bounds": [
+    -4000.0,
+    1000.0,
+    -3000.0,
+    2000.0
+   ],
+   "building_faces": 8737,
+   "road_faces": 20792,
+   "glb": "chunk_-4_1.glb",
+   "building_lines": "chunk_-4_1.bld.lines.bin",
+   "building_line_segments": 22628,
+   "road_lines": "chunk_-4_1.road.lines.bin",
+   "road_line_segments": 17728
+  },
+  {
+   "id": "chunk_-4_2",
+   "ix": -4,
+   "iy": 2,
+   "bounds": [
+    -4000.0,
+    2000.0,
+    -3000.0,
+    3000.0
+   ],
+   "building_faces": 14942,
+   "road_faces": 23983,
+   "glb": "chunk_-4_2.glb",
+   "building_lines": "chunk_-4_2.bld.lines.bin",
+   "building_line_segments": 37554,
+   "road_lines": "chunk_-4_2.road.lines.bin",
+   "road_line_segments": 20079
+  },
+  {
+   "id": "chunk_-4_3",
+   "ix": -4,
+   "iy": 3,
+   "bounds": [
+    -4000.0,
+    3000.0,
+    -3000.0,
+    4000.0
+   ],
+   "building_faces": 9709,
+   "road_faces": 14099,
+   "glb": "chunk_-4_3.glb",
+   "building_lines": "chunk_-4_3.bld.lines.bin",
+   "building_line_segments": 24579,
+   "road_lines": "chunk_-4_3.road.lines.bin",
+   "road_line_segments": 11283
+  },
+  {
+   "id": "chunk_-4_4",
+   "ix": -4,
+   "iy": 4,
+   "bounds": [
+    -4000.0,
+    4000.0,
+    -3000.0,
+    5000.0
+   ],
+   "building_faces": 0,
+   "road_faces": 0
+  },
+  {
+   "id": "chunk_-3_-5",
+   "ix": -3,
+   "iy": -5,
+   "bounds": [
+    -3000.0,
+    -5000.0,
+    -2000.0,
+    -4000.0
+   ],
+   "building_faces": 176,
+   "road_faces": 764,
+   "glb": "chunk_-3_-5.glb",
+   "building_lines": "chunk_-3_-5.bld.lines.bin",
+   "building_line_segments": 464,
+   "road_lines": "chunk_-3_-5.road.lines.bin",
+   "road_line_segments": 789
+  },
+  {
+   "id": "chunk_-3_-4",
+   "ix": -3,
+   "iy": -4,
+   "bounds": [
+    -3000.0,
+    -4000.0,
+    -2000.0,
+    -3000.0
+   ],
+   "building_faces": 686,
+   "road_faces": 3627,
+   "glb": "chunk_-3_-4.glb",
+   "building_lines": "chunk_-3_-4.bld.lines.bin",
+   "building_line_segments": 1843,
+   "road_lines": "chunk_-3_-4.road.lines.bin",
+   "road_line_segments": 3621
+  },
+  {
+   "id": "chunk_-3_-3",
+   "ix": -3,
+   "iy": -3,
+   "bounds": [
+    -3000.0,
+    -3000.0,
+    -2000.0,
+    -2000.0
+   ],
+   "building_faces": 5449,
+   "road_faces": 15999,
+   "glb": "chunk_-3_-3.glb",
+   "building_lines": "chunk_-3_-3.bld.lines.bin",
+   "building_line_segments": 14223,
+   "road_lines": "chunk_-3_-3.road.lines.bin",
+   "road_line_segments": 13610
+  },
+  {
+   "id": "chunk_-3_-2",
+   "ix": -3,
+   "iy": -2,
+   "bounds": [
+    -3000.0,
+    -2000.0,
+    -2000.0,
+    -1000.0
+   ],
+   "building_faces": 31171,
+   "road_faces": 43154,
+   "glb": "chunk_-3_-2.glb",
+   "building_lines": "chunk_-3_-2.bld.lines.bin",
+   "building_line_segments": 78877,
+   "road_lines": "chunk_-3_-2.road.lines.bin",
+   "road_line_segments": 33329
+  },
+  {
+   "id": "chunk_-3_-1",
+   "ix": -3,
+   "iy": -1,
+   "bounds": [
+    -3000.0,
+    -1000.0,
+    -2000.0,
+    0.0
+   ],
+   "building_faces": 12329,
+   "road_faces": 24060,
+   "glb": "chunk_-3_-1.glb",
+   "building_lines": "chunk_-3_-1.bld.lines.bin",
+   "building_line_segments": 31945,
+   "road_lines": "chunk_-3_-1.road.lines.bin",
+   "road_line_segments": 20791
+  },
+  {
+   "id": "chunk_-3_0",
+   "ix": -3,
+   "iy": 0,
+   "bounds": [
+    -3000.0,
+    0.0,
+    -2000.0,
+    1000.0
+   ],
+   "building_faces": 9207,
+   "road_faces": 22460,
+   "glb": "chunk_-3_0.glb",
+   "building_lines": "chunk_-3_0.bld.lines.bin",
+   "building_line_segments": 23433,
+   "road_lines": "chunk_-3_0.road.lines.bin",
+   "road_line_segments": 17589
+  },
+  {
+   "id": "chunk_-3_1",
+   "ix": -3,
+   "iy": 1,
+   "bounds": [
+    -3000.0,
+    1000.0,
+    -2000.0,
+    2000.0
+   ],
+   "building_faces": 17473,
+   "road_faces": 22268,
+   "glb": "chunk_-3_1.glb",
+   "building_lines": "chunk_-3_1.bld.lines.bin",
+   "building_line_segments": 45386,
+   "road_lines": "chunk_-3_1.road.lines.bin",
+   "road_line_segments": 18675
+  },
+  {
+   "id": "chunk_-3_2",
+   "ix": -3,
+   "iy": 2,
+   "bounds": [
+    -3000.0,
+    2000.0,
+    -2000.0,
+    3000.0
+   ],
+   "building_faces": 13861,
+   "road_faces": 12640,
+   "glb": "chunk_-3_2.glb",
+   "building_lines": "chunk_-3_2.bld.lines.bin",
+   "building_line_segments": 35299,
+   "road_lines": "chunk_-3_2.road.lines.bin",
+   "road_line_segments": 11213
+  },
+  {
+   "id": "chunk_-3_3",
+   "ix": -3,
+   "iy": 3,
+   "bounds": [
+    -3000.0,
+    3000.0,
+    -2000.0,
+    4000.0
+   ],
+   "building_faces": 19798,
+   "road_faces": 32078,
+   "glb": "chunk_-3_3.glb",
+   "building_lines": "chunk_-3_3.bld.lines.bin",
+   "building_line_segments": 50441,
+   "road_lines": "chunk_-3_3.road.lines.bin",
+   "road_line_segments": 25113
+  },
+  {
+   "id": "chunk_-3_4",
+   "ix": -3,
+   "iy": 4,
+   "bounds": [
+    -3000.0,
+    4000.0,
+    -2000.0,
+    5000.0
+   ],
+   "building_faces": 5565,
+   "road_faces": 6519,
+   "glb": "chunk_-3_4.glb",
+   "building_lines": "chunk_-3_4.bld.lines.bin",
+   "building_line_segments": 14189,
+   "road_lines": "chunk_-3_4.road.lines.bin",
+   "road_line_segments": 5376
+  },
+  {
+   "id": "chunk_-2_-5",
+   "ix": -2,
+   "iy": -5,
+   "bounds": [
+    -2000.0,
+    -5000.0,
+    -1000.0,
+    -4000.0
+   ],
+   "building_faces": 222,
+   "road_faces": 1732,
+   "glb": "chunk_-2_-5.glb",
+   "building_lines": "chunk_-2_-5.bld.lines.bin",
+   "building_line_segments": 592,
+   "road_lines": "chunk_-2_-5.road.lines.bin",
+   "road_line_segments": 1733
+  },
+  {
+   "id": "chunk_-2_-4",
+   "ix": -2,
+   "iy": -4,
+   "bounds": [
+    -2000.0,
+    -4000.0,
+    -1000.0,
+    -3000.0
+   ],
+   "building_faces": 718,
+   "road_faces": 1063,
+   "glb": "chunk_-2_-4.glb",
+   "building_lines": "chunk_-2_-4.bld.lines.bin",
+   "building_line_segments": 1875,
+   "road_lines": "chunk_-2_-4.road.lines.bin",
+   "road_line_segments": 1107
+  },
+  {
+   "id": "chunk_-2_-3",
+   "ix": -2,
+   "iy": -3,
+   "bounds": [
+    -2000.0,
+    -3000.0,
+    -1000.0,
+    -2000.0
+   ],
+   "building_faces": 1883,
+   "road_faces": 6455,
+   "glb": "chunk_-2_-3.glb",
+   "building_lines": "chunk_-2_-3.bld.lines.bin",
+   "building_line_segments": 5004,
+   "road_lines": "chunk_-2_-3.road.lines.bin",
+   "road_line_segments": 5584
+  },
+  {
+   "id": "chunk_-2_-2",
+   "ix": -2,
+   "iy": -2,
+   "bounds": [
+    -2000.0,
+    -2000.0,
+    -1000.0,
+    -1000.0
+   ],
+   "building_faces": 24699,
+   "road_faces": 35028,
+   "glb": "chunk_-2_-2.glb",
+   "building_lines": "chunk_-2_-2.bld.lines.bin",
+   "building_line_segments": 62270,
+   "road_lines": "chunk_-2_-2.road.lines.bin",
+   "road_line_segments": 27247
+  },
+  {
+   "id": "chunk_-2_-1",
+   "ix": -2,
+   "iy": -1,
+   "bounds": [
+    -2000.0,
+    -1000.0,
+    -1000.0,
+    0.0
+   ],
+   "building_faces": 43922,
+   "road_faces": 43235,
+   "glb": "chunk_-2_-1.glb",
+   "building_lines": "chunk_-2_-1.bld.lines.bin",
+   "building_line_segments": 102781,
+   "road_lines": "chunk_-2_-1.road.lines.bin",
+   "road_line_segments": 33923
+  },
+  {
+   "id": "chunk_-2_0",
+   "ix": -2,
+   "iy": 0,
+   "bounds": [
+    -2000.0,
+    0.0,
+    -1000.0,
+    1000.0
+   ],
+   "building_faces": 20309,
+   "road_faces": 23763,
+   "glb": "chunk_-2_0.glb",
+   "building_lines": "chunk_-2_0.bld.lines.bin",
+   "building_line_segments": 46543,
+   "road_lines": "chunk_-2_0.road.lines.bin",
+   "road_line_segments": 19061
+  },
+  {
+   "id": "chunk_-2_1",
+   "ix": -2,
+   "iy": 1,
+   "bounds": [
+    -2000.0,
+    1000.0,
+    -1000.0,
+    2000.0
+   ],
+   "building_faces": 1476,
+   "road_faces": 9529,
+   "glb": "chunk_-2_1.glb",
+   "building_lines": "chunk_-2_1.bld.lines.bin",
+   "building_line_segments": 3813,
+   "road_lines": "chunk_-2_1.road.lines.bin",
+   "road_line_segments": 8091
+  },
+  {
+   "id": "chunk_-2_2",
+   "ix": -2,
+   "iy": 2,
+   "bounds": [
+    -2000.0,
+    2000.0,
+    -1000.0,
+    3000.0
+   ],
+   "building_faces": 10275,
+   "road_faces": 19037,
+   "glb": "chunk_-2_2.glb",
+   "building_lines": "chunk_-2_2.bld.lines.bin",
+   "building_line_segments": 26330,
+   "road_lines": "chunk_-2_2.road.lines.bin",
+   "road_line_segments": 15755
+  },
+  {
+   "id": "chunk_-2_3",
+   "ix": -2,
+   "iy": 3,
+   "bounds": [
+    -2000.0,
+    3000.0,
+    -1000.0,
+    4000.0
+   ],
+   "building_faces": 7430,
+   "road_faces": 10106,
+   "glb": "chunk_-2_3.glb",
+   "building_lines": "chunk_-2_3.bld.lines.bin",
+   "building_line_segments": 19171,
+   "road_lines": "chunk_-2_3.road.lines.bin",
+   "road_line_segments": 8733
+  },
+  {
+   "id": "chunk_-2_4",
+   "ix": -2,
+   "iy": 4,
+   "bounds": [
+    -2000.0,
+    4000.0,
+    -1000.0,
+    5000.0
+   ],
+   "building_faces": 3469,
+   "road_faces": 3847,
+   "glb": "chunk_-2_4.glb",
+   "building_lines": "chunk_-2_4.bld.lines.bin",
+   "building_line_segments": 9056,
+   "road_lines": "chunk_-2_4.road.lines.bin",
+   "road_line_segments": 3569
+  },
+  {
+   "id": "chunk_-1_-5",
+   "ix": -1,
+   "iy": -5,
+   "bounds": [
+    -1000.0,
+    -5000.0,
+    0.0,
+    -4000.0
+   ],
+   "building_faces": 0,
+   "road_faces": 1624,
+   "glb": "chunk_-1_-5.glb",
+   "road_lines": "chunk_-1_-5.road.lines.bin",
+   "road_line_segments": 1644
+  },
+  {
+   "id": "chunk_-1_-4",
+   "ix": -1,
+   "iy": -4,
+   "bounds": [
+    -1000.0,
+    -4000.0,
+    0.0,
+    -3000.0
+   ],
+   "building_faces": 117,
+   "road_faces": 2372,
+   "glb": "chunk_-1_-4.glb",
+   "building_lines": "chunk_-1_-4.bld.lines.bin",
+   "building_line_segments": 314,
+   "road_lines": "chunk_-1_-4.road.lines.bin",
+   "road_line_segments": 2337
+  },
+  {
+   "id": "chunk_-1_-3",
+   "ix": -1,
+   "iy": -3,
+   "bounds": [
+    -1000.0,
+    -3000.0,
+    0.0,
+    -2000.0
+   ],
+   "building_faces": 7847,
+   "road_faces": 11284,
+   "glb": "chunk_-1_-3.glb",
+   "building_lines": "chunk_-1_-3.bld.lines.bin",
+   "building_line_segments": 20682,
+   "road_lines": "chunk_-1_-3.road.lines.bin",
+   "road_line_segments": 9566
+  },
+  {
+   "id": "chunk_-1_-2",
+   "ix": -1,
+   "iy": -2,
+   "bounds": [
+    -1000.0,
+    -2000.0,
+    0.0,
+    -1000.0
+   ],
+   "building_faces": 26723,
+   "road_faces": 31445,
+   "glb": "chunk_-1_-2.glb",
+   "building_lines": "chunk_-1_-2.bld.lines.bin",
+   "building_line_segments": 61620,
+   "road_lines": "chunk_-1_-2.road.lines.bin",
+   "road_line_segments": 26241
+  },
+  {
+   "id": "chunk_-1_-1",
+   "ix": -1,
+   "iy": -1,
+   "bounds": [
+    -1000.0,
+    -1000.0,
+    0.0,
+    0.0
+   ],
+   "building_faces": 71807,
+   "road_faces": 52105,
+   "glb": "chunk_-1_-1.glb",
+   "building_lines": "chunk_-1_-1.bld.lines.bin",
+   "building_line_segments": 158345,
+   "road_lines": "chunk_-1_-1.road.lines.bin",
+   "road_line_segments": 39293
+  },
+  {
+   "id": "chunk_-1_0",
+   "ix": -1,
+   "iy": 0,
+   "bounds": [
+    -1000.0,
+    0.0,
+    0.0,
+    1000.0
+   ],
+   "building_faces": 26579,
+   "road_faces": 33067,
+   "glb": "chunk_-1_0.glb",
+   "building_lines": "chunk_-1_0.bld.lines.bin",
+   "building_line_segments": 57198,
+   "road_lines": "chunk_-1_0.road.lines.bin",
+   "road_line_segments": 25426
+  },
+  {
+   "id": "chunk_-1_1",
+   "ix": -1,
+   "iy": 1,
+   "bounds": [
+    -1000.0,
+    1000.0,
+    0.0,
+    2000.0
+   ],
+   "building_faces": 15343,
+   "road_faces": 19776,
+   "glb": "chunk_-1_1.glb",
+   "building_lines": "chunk_-1_1.bld.lines.bin",
+   "building_line_segments": 34084,
+   "road_lines": "chunk_-1_1.road.lines.bin",
+   "road_line_segments": 15486
+  },
+  {
+   "id": "chunk_-1_2",
+   "ix": -1,
+   "iy": 2,
+   "bounds": [
+    -1000.0,
+    2000.0,
+    0.0,
+    3000.0
+   ],
+   "building_faces": 2256,
+   "road_faces": 9884,
+   "glb": "chunk_-1_2.glb",
+   "building_lines": "chunk_-1_2.bld.lines.bin",
+   "building_line_segments": 5495,
+   "road_lines": "chunk_-1_2.road.lines.bin",
+   "road_line_segments": 7861
+  },
+  {
+   "id": "chunk_-1_3",
+   "ix": -1,
+   "iy": 3,
+   "bounds": [
+    -1000.0,
+    3000.0,
+    0.0,
+    4000.0
+   ],
+   "building_faces": 1180,
+   "road_faces": 7941,
+   "glb": "chunk_-1_3.glb",
+   "building_lines": "chunk_-1_3.bld.lines.bin",
+   "building_line_segments": 2826,
+   "road_lines": "chunk_-1_3.road.lines.bin",
+   "road_line_segments": 6262
+  },
+  {
+   "id": "chunk_-1_4",
+   "ix": -1,
+   "iy": 4,
+   "bounds": [
+    -1000.0,
+    4000.0,
+    0.0,
+    5000.0
+   ],
+   "building_faces": 151,
+   "road_faces": 2226,
+   "glb": "chunk_-1_4.glb",
+   "building_lines": "chunk_-1_4.bld.lines.bin",
+   "building_line_segments": 403,
+   "road_lines": "chunk_-1_4.road.lines.bin",
+   "road_line_segments": 1990
+  },
+  {
+   "id": "chunk_0_-5",
+   "ix": 0,
+   "iy": -5,
+   "bounds": [
+    0.0,
+    -5000.0,
+    1000.0,
+    -4000.0
+   ],
+   "building_faces": 918,
+   "road_faces": 2844,
+   "glb": "chunk_0_-5.glb",
+   "building_lines": "chunk_0_-5.bld.lines.bin",
+   "building_line_segments": 2552,
+   "road_lines": "chunk_0_-5.road.lines.bin",
+   "road_line_segments": 2753
+  },
+  {
+   "id": "chunk_0_-4",
+   "ix": 0,
+   "iy": -4,
+   "bounds": [
+    0.0,
+    -4000.0,
+    1000.0,
+    -3000.0
+   ],
+   "building_faces": 1041,
+   "road_faces": 3998,
+   "glb": "chunk_0_-4.glb",
+   "building_lines": "chunk_0_-4.bld.lines.bin",
+   "building_line_segments": 2169,
+   "road_lines": "chunk_0_-4.road.lines.bin",
+   "road_line_segments": 3857
+  },
+  {
+   "id": "chunk_0_-3",
+   "ix": 0,
+   "iy": -3,
+   "bounds": [
+    0.0,
+    -3000.0,
+    1000.0,
+    -2000.0
+   ],
+   "building_faces": 17601,
+   "road_faces": 20099,
+   "glb": "chunk_0_-3.glb",
+   "building_lines": "chunk_0_-3.bld.lines.bin",
+   "building_line_segments": 45878,
+   "road_lines": "chunk_0_-3.road.lines.bin",
+   "road_line_segments": 15978
+  },
+  {
+   "id": "chunk_0_-2",
+   "ix": 0,
+   "iy": -2,
+   "bounds": [
+    0.0,
+    -2000.0,
+    1000.0,
+    -1000.0
+   ],
+   "building_faces": 63804,
+   "road_faces": 45947,
+   "glb": "chunk_0_-2.glb",
+   "building_lines": "chunk_0_-2.bld.lines.bin",
+   "building_line_segments": 153958,
+   "road_lines": "chunk_0_-2.road.lines.bin",
+   "road_line_segments": 34327
+  },
+  {
+   "id": "chunk_0_-1",
+   "ix": 0,
+   "iy": -1,
+   "bounds": [
+    0.0,
+    -1000.0,
+    1000.0,
+    0.0
+   ],
+   "building_faces": 53108,
+   "road_faces": 40619,
+   "glb": "chunk_0_-1.glb",
+   "building_lines": "chunk_0_-1.bld.lines.bin",
+   "building_line_segments": 115499,
+   "road_lines": "chunk_0_-1.road.lines.bin",
+   "road_line_segments": 31965
+  },
+  {
+   "id": "chunk_0_0",
+   "ix": 0,
+   "iy": 0,
+   "bounds": [
+    0.0,
+    0.0,
+    1000.0,
+    1000.0
+   ],
+   "building_faces": 46789,
+   "road_faces": 47374,
+   "glb": "chunk_0_0.glb",
+   "building_lines": "chunk_0_0.bld.lines.bin",
+   "building_line_segments": 102414,
+   "road_lines": "chunk_0_0.road.lines.bin",
+   "road_line_segments": 37130
+  },
+  {
+   "id": "chunk_0_1",
+   "ix": 0,
+   "iy": 1,
+   "bounds": [
+    0.0,
+    1000.0,
+    1000.0,
+    2000.0
+   ],
+   "building_faces": 30934,
+   "road_faces": 37605,
+   "glb": "chunk_0_1.glb",
+   "building_lines": "chunk_0_1.bld.lines.bin",
+   "building_line_segments": 70977,
+   "road_lines": "chunk_0_1.road.lines.bin",
+   "road_line_segments": 30981
+  },
+  {
+   "id": "chunk_0_2",
+   "ix": 0,
+   "iy": 2,
+   "bounds": [
+    0.0,
+    2000.0,
+    1000.0,
+    3000.0
+   ],
+   "building_faces": 22484,
+   "road_faces": 33919,
+   "glb": "chunk_0_2.glb",
+   "building_lines": "chunk_0_2.bld.lines.bin",
+   "building_line_segments": 55654,
+   "road_lines": "chunk_0_2.road.lines.bin",
+   "road_line_segments": 26819
+  },
+  {
+   "id": "chunk_0_3",
+   "ix": 0,
+   "iy": 3,
+   "bounds": [
+    0.0,
+    3000.0,
+    1000.0,
+    4000.0
+   ],
+   "building_faces": 1854,
+   "road_faces": 2594,
+   "glb": "chunk_0_3.glb",
+   "building_lines": "chunk_0_3.bld.lines.bin",
+   "building_line_segments": 4482,
+   "road_lines": "chunk_0_3.road.lines.bin",
+   "road_line_segments": 2371
+  },
+  {
+   "id": "chunk_0_4",
+   "ix": 0,
+   "iy": 4,
+   "bounds": [
+    0.0,
+    4000.0,
+    1000.0,
+    5000.0
+   ],
+   "building_faces": 137,
+   "road_faces": 856,
+   "glb": "chunk_0_4.glb",
+   "building_lines": "chunk_0_4.bld.lines.bin",
+   "building_line_segments": 367,
+   "road_lines": "chunk_0_4.road.lines.bin",
+   "road_line_segments": 891
+  },
+  {
+   "id": "chunk_1_-5",
+   "ix": 1,
+   "iy": -5,
+   "bounds": [
+    1000.0,
+    -5000.0,
+    2000.0,
+    -4000.0
+   ],
+   "building_faces": 15233,
+   "road_faces": 15587,
+   "glb": "chunk_1_-5.glb",
+   "building_lines": "chunk_1_-5.bld.lines.bin",
+   "building_line_segments": 39808,
+   "road_lines": "chunk_1_-5.road.lines.bin",
+   "road_line_segments": 12483
+  },
+  {
+   "id": "chunk_1_-4",
+   "ix": 1,
+   "iy": -4,
+   "bounds": [
+    1000.0,
+    -4000.0,
+    2000.0,
+    -3000.0
+   ],
+   "building_faces": 4236,
+   "road_faces": 9230,
+   "glb": "chunk_1_-4.glb",
+   "building_lines": "chunk_1_-4.bld.lines.bin",
+   "building_line_segments": 11250,
+   "road_lines": "chunk_1_-4.road.lines.bin",
+   "road_line_segments": 8248
+  },
+  {
+   "id": "chunk_1_-3",
+   "ix": 1,
+   "iy": -3,
+   "bounds": [
+    1000.0,
+    -3000.0,
+    2000.0,
+    -2000.0
+   ],
+   "building_faces": 19508,
+   "road_faces": 26079,
+   "glb": "chunk_1_-3.glb",
+   "building_lines": "chunk_1_-3.bld.lines.bin",
+   "building_line_segments": 49701,
+   "road_lines": "chunk_1_-3.road.lines.bin",
+   "road_line_segments": 21828
+  },
+  {
+   "id": "chunk_1_-2",
+   "ix": 1,
+   "iy": -2,
+   "bounds": [
+    1000.0,
+    -2000.0,
+    2000.0,
+    -1000.0
+   ],
+   "building_faces": 26448,
+   "road_faces": 31974,
+   "glb": "chunk_1_-2.glb",
+   "building_lines": "chunk_1_-2.bld.lines.bin",
+   "building_line_segments": 67628,
+   "road_lines": "chunk_1_-2.road.lines.bin",
+   "road_line_segments": 26221
+  },
+  {
+   "id": "chunk_1_-1",
+   "ix": 1,
+   "iy": -1,
+   "bounds": [
+    1000.0,
+    -1000.0,
+    2000.0,
+    0.0
+   ],
+   "building_faces": 16056,
+   "road_faces": 37892,
+   "glb": "chunk_1_-1.glb",
+   "building_lines": "chunk_1_-1.bld.lines.bin",
+   "building_line_segments": 36364,
+   "road_lines": "chunk_1_-1.road.lines.bin",
+   "road_line_segments": 30366
+  },
+  {
+   "id": "chunk_1_0",
+   "ix": 1,
+   "iy": 0,
+   "bounds": [
+    1000.0,
+    0.0,
+    2000.0,
+    1000.0
+   ],
+   "building_faces": 26896,
+   "road_faces": 31768,
+   "glb": "chunk_1_0.glb",
+   "building_lines": "chunk_1_0.bld.lines.bin",
+   "building_line_segments": 62632,
+   "road_lines": "chunk_1_0.road.lines.bin",
+   "road_line_segments": 26479
+  },
+  {
+   "id": "chunk_1_1",
+   "ix": 1,
+   "iy": 1,
+   "bounds": [
+    1000.0,
+    1000.0,
+    2000.0,
+    2000.0
+   ],
+   "building_faces": 16823,
+   "road_faces": 31632,
+   "glb": "chunk_1_1.glb",
+   "building_lines": "chunk_1_1.bld.lines.bin",
+   "building_line_segments": 41778,
+   "road_lines": "chunk_1_1.road.lines.bin",
+   "road_line_segments": 25370
+  },
+  {
+   "id": "chunk_1_2",
+   "ix": 1,
+   "iy": 2,
+   "bounds": [
+    1000.0,
+    2000.0,
+    2000.0,
+    3000.0
+   ],
+   "building_faces": 11989,
+   "road_faces": 24295,
+   "glb": "chunk_1_2.glb",
+   "building_lines": "chunk_1_2.bld.lines.bin",
+   "building_line_segments": 29422,
+   "road_lines": "chunk_1_2.road.lines.bin",
+   "road_line_segments": 19463
+  },
+  {
+   "id": "chunk_1_3",
+   "ix": 1,
+   "iy": 3,
+   "bounds": [
+    1000.0,
+    3000.0,
+    2000.0,
+    4000.0
+   ],
+   "building_faces": 67,
+   "road_faces": 347,
+   "glb": "chunk_1_3.glb",
+   "building_lines": "chunk_1_3.bld.lines.bin",
+   "building_line_segments": 176,
+   "road_lines": "chunk_1_3.road.lines.bin",
+   "road_line_segments": 374
+  },
+  {
+   "id": "chunk_1_4",
+   "ix": 1,
+   "iy": 4,
+   "bounds": [
+    1000.0,
+    4000.0,
+    2000.0,
+    5000.0
+   ],
+   "building_faces": 255,
+   "road_faces": 391,
+   "glb": "chunk_1_4.glb",
+   "building_lines": "chunk_1_4.bld.lines.bin",
+   "building_line_segments": 673,
+   "road_lines": "chunk_1_4.road.lines.bin",
+   "road_line_segments": 409
+  },
+  {
+   "id": "chunk_2_-5",
+   "ix": 2,
+   "iy": -5,
+   "bounds": [
+    2000.0,
+    -5000.0,
+    3000.0,
+    -4000.0
+   ],
+   "building_faces": 1342,
+   "road_faces": 1281,
+   "glb": "chunk_2_-5.glb",
+   "building_lines": "chunk_2_-5.bld.lines.bin",
+   "building_line_segments": 3534,
+   "road_lines": "chunk_2_-5.road.lines.bin",
+   "road_line_segments": 1128
+  },
+  {
+   "id": "chunk_2_-4",
+   "ix": 2,
+   "iy": -4,
+   "bounds": [
+    2000.0,
+    -4000.0,
+    3000.0,
+    -3000.0
+   ],
+   "building_faces": 682,
+   "road_faces": 3839,
+   "glb": "chunk_2_-4.glb",
+   "building_lines": "chunk_2_-4.bld.lines.bin",
+   "building_line_segments": 1806,
+   "road_lines": "chunk_2_-4.road.lines.bin",
+   "road_line_segments": 3735
+  },
+  {
+   "id": "chunk_2_-3",
+   "ix": 2,
+   "iy": -3,
+   "bounds": [
+    2000.0,
+    -3000.0,
+    3000.0,
+    -2000.0
+   ],
+   "building_faces": 16498,
+   "road_faces": 17630,
+   "glb": "chunk_2_-3.glb",
+   "building_lines": "chunk_2_-3.bld.lines.bin",
+   "building_line_segments": 42008,
+   "road_lines": "chunk_2_-3.road.lines.bin",
+   "road_line_segments": 14634
+  },
+  {
+   "id": "chunk_2_-2",
+   "ix": 2,
+   "iy": -2,
+   "bounds": [
+    2000.0,
+    -2000.0,
+    3000.0,
+    -1000.0
+   ],
+   "building_faces": 11626,
+   "road_faces": 18630,
+   "glb": "chunk_2_-2.glb",
+   "building_lines": "chunk_2_-2.bld.lines.bin",
+   "building_line_segments": 28916,
+   "road_lines": "chunk_2_-2.road.lines.bin",
+   "road_line_segments": 15262
+  },
+  {
+   "id": "chunk_2_-1",
+   "ix": 2,
+   "iy": -1,
+   "bounds": [
+    2000.0,
+    -1000.0,
+    3000.0,
+    0.0
+   ],
+   "building_faces": 12136,
+   "road_faces": 21007,
+   "glb": "chunk_2_-1.glb",
+   "building_lines": "chunk_2_-1.bld.lines.bin",
+   "building_line_segments": 29903,
+   "road_lines": "chunk_2_-1.road.lines.bin",
+   "road_line_segments": 17579
+  },
+  {
+   "id": "chunk_2_0",
+   "ix": 2,
+   "iy": 0,
+   "bounds": [
+    2000.0,
+    0.0,
+    3000.0,
+    1000.0
+   ],
+   "building_faces": 20970,
+   "road_faces": 28197,
+   "glb": "chunk_2_0.glb",
+   "building_lines": "chunk_2_0.bld.lines.bin",
+   "building_line_segments": 53544,
+   "road_lines": "chunk_2_0.road.lines.bin",
+   "road_line_segments": 23069
+  },
+  {
+   "id": "chunk_2_1",
+   "ix": 2,
+   "iy": 1,
+   "bounds": [
+    2000.0,
+    1000.0,
+    3000.0,
+    2000.0
+   ],
+   "building_faces": 8399,
+   "road_faces": 16541,
+   "glb": "chunk_2_1.glb",
+   "building_lines": "chunk_2_1.bld.lines.bin",
+   "building_line_segments": 21714,
+   "road_lines": "chunk_2_1.road.lines.bin",
+   "road_line_segments": 13704
+  },
+  {
+   "id": "chunk_2_2",
+   "ix": 2,
+   "iy": 2,
+   "bounds": [
+    2000.0,
+    2000.0,
+    3000.0,
+    3000.0
+   ],
+   "building_faces": 12376,
+   "road_faces": 14706,
+   "glb": "chunk_2_2.glb",
+   "building_lines": "chunk_2_2.bld.lines.bin",
+   "building_line_segments": 31642,
+   "road_lines": "chunk_2_2.road.lines.bin",
+   "road_line_segments": 12114
+  },
+  {
+   "id": "chunk_2_3",
+   "ix": 2,
+   "iy": 3,
+   "bounds": [
+    2000.0,
+    3000.0,
+    3000.0,
+    4000.0
+   ],
+   "building_faces": 489,
+   "road_faces": 635,
+   "glb": "chunk_2_3.glb",
+   "building_lines": "chunk_2_3.bld.lines.bin",
+   "building_line_segments": 1291,
+   "road_lines": "chunk_2_3.road.lines.bin",
+   "road_line_segments": 668
+  },
+  {
+   "id": "chunk_2_4",
+   "ix": 2,
+   "iy": 4,
+   "bounds": [
+    2000.0,
+    4000.0,
+    3000.0,
+    5000.0
+   ],
+   "building_faces": 154,
+   "road_faces": 75,
+   "glb": "chunk_2_4.glb",
+   "building_lines": "chunk_2_4.bld.lines.bin",
+   "building_line_segments": 399,
+   "road_lines": "chunk_2_4.road.lines.bin",
+   "road_line_segments": 87
+  },
+  {
+   "id": "chunk_3_-5",
+   "ix": 3,
+   "iy": -5,
+   "bounds": [
+    3000.0,
+    -5000.0,
+    4000.0,
+    -4000.0
+   ],
+   "building_faces": 0,
+   "road_faces": 0
+  },
+  {
+   "id": "chunk_3_-4",
+   "ix": 3,
+   "iy": -4,
+   "bounds": [
+    3000.0,
+    -4000.0,
+    4000.0,
+    -3000.0
+   ],
+   "building_faces": 2592,
+   "road_faces": 5381,
+   "glb": "chunk_3_-4.glb",
+   "building_lines": "chunk_3_-4.bld.lines.bin",
+   "building_line_segments": 6854,
+   "road_lines": "chunk_3_-4.road.lines.bin",
+   "road_line_segments": 5036
+  },
+  {
+   "id": "chunk_3_-3",
+   "ix": 3,
+   "iy": -3,
+   "bounds": [
+    3000.0,
+    -3000.0,
+    4000.0,
+    -2000.0
+   ],
+   "building_faces": 17766,
+   "road_faces": 21999,
+   "glb": "chunk_3_-3.glb",
+   "building_lines": "chunk_3_-3.bld.lines.bin",
+   "building_line_segments": 46206,
+   "road_lines": "chunk_3_-3.road.lines.bin",
+   "road_line_segments": 17676
+  },
+  {
+   "id": "chunk_3_-2",
+   "ix": 3,
+   "iy": -2,
+   "bounds": [
+    3000.0,
+    -2000.0,
+    4000.0,
+    -1000.0
+   ],
+   "building_faces": 6151,
+   "road_faces": 10173,
+   "glb": "chunk_3_-2.glb",
+   "building_lines": "chunk_3_-2.bld.lines.bin",
+   "building_line_segments": 15853,
+   "road_lines": "chunk_3_-2.road.lines.bin",
+   "road_line_segments": 8770
+  },
+  {
+   "id": "chunk_3_-1",
+   "ix": 3,
+   "iy": -1,
+   "bounds": [
+    3000.0,
+    -1000.0,
+    4000.0,
+    0.0
+   ],
+   "building_faces": 4835,
+   "road_faces": 14701,
+   "glb": "chunk_3_-1.glb",
+   "building_lines": "chunk_3_-1.bld.lines.bin",
+   "building_line_segments": 12239,
+   "road_lines": "chunk_3_-1.road.lines.bin",
+   "road_line_segments": 12637
+  },
+  {
+   "id": "chunk_3_0",
+   "ix": 3,
+   "iy": 0,
+   "bounds": [
+    3000.0,
+    0.0,
+    4000.0,
+    1000.0
+   ],
+   "building_faces": 7364,
+   "road_faces": 16859,
+   "glb": "chunk_3_0.glb",
+   "building_lines": "chunk_3_0.bld.lines.bin",
+   "building_line_segments": 19047,
+   "road_lines": "chunk_3_0.road.lines.bin",
+   "road_line_segments": 14662
+  },
+  {
+   "id": "chunk_3_1",
+   "ix": 3,
+   "iy": 1,
+   "bounds": [
+    3000.0,
+    1000.0,
+    4000.0,
+    2000.0
+   ],
+   "building_faces": 6571,
+   "road_faces": 11112,
+   "glb": "chunk_3_1.glb",
+   "building_lines": "chunk_3_1.bld.lines.bin",
+   "building_line_segments": 17164,
+   "road_lines": "chunk_3_1.road.lines.bin",
+   "road_line_segments": 10475
+  },
+  {
+   "id": "chunk_3_2",
+   "ix": 3,
+   "iy": 2,
+   "bounds": [
+    3000.0,
+    2000.0,
+    4000.0,
+    3000.0
+   ],
+   "building_faces": 18089,
+   "road_faces": 21070,
+   "glb": "chunk_3_2.glb",
+   "building_lines": "chunk_3_2.bld.lines.bin",
+   "building_line_segments": 46901,
+   "road_lines": "chunk_3_2.road.lines.bin",
+   "road_line_segments": 17589
+  },
+  {
+   "id": "chunk_3_3",
+   "ix": 3,
+   "iy": 3,
+   "bounds": [
+    3000.0,
+    3000.0,
+    4000.0,
+    4000.0
+   ],
+   "building_faces": 866,
+   "road_faces": 2352,
+   "glb": "chunk_3_3.glb",
+   "building_lines": "chunk_3_3.bld.lines.bin",
+   "building_line_segments": 2289,
+   "road_lines": "chunk_3_3.road.lines.bin",
+   "road_line_segments": 2268
+  },
+  {
+   "id": "chunk_3_4",
+   "ix": 3,
+   "iy": 4,
+   "bounds": [
+    3000.0,
+    4000.0,
+    4000.0,
+    5000.0
+   ],
+   "building_faces": 0,
+   "road_faces": 0
+  },
+  {
+   "id": "chunk_4_-4",
+   "ix": 4,
+   "iy": -4,
+   "bounds": [
+    4000.0,
+    -4000.0,
+    5000.0,
+    -3000.0
+   ],
+   "building_faces": 0,
+   "road_faces": 0
+  },
+  {
+   "id": "chunk_4_-3",
+   "ix": 4,
+   "iy": -3,
+   "bounds": [
+    4000.0,
+    -3000.0,
+    5000.0,
+    -2000.0
+   ],
+   "building_faces": 3786,
+   "road_faces": 5065,
+   "glb": "chunk_4_-3.glb",
+   "building_lines": "chunk_4_-3.bld.lines.bin",
+   "building_line_segments": 9886,
+   "road_lines": "chunk_4_-3.road.lines.bin",
+   "road_line_segments": 4238
+  },
+  {
+   "id": "chunk_4_-2",
+   "ix": 4,
+   "iy": -2,
+   "bounds": [
+    4000.0,
+    -2000.0,
+    5000.0,
+    -1000.0
+   ],
+   "building_faces": 480,
+   "road_faces": 1649,
+   "glb": "chunk_4_-2.glb",
+   "building_lines": "chunk_4_-2.bld.lines.bin",
+   "building_line_segments": 1268,
+   "road_lines": "chunk_4_-2.road.lines.bin",
+   "road_line_segments": 1556
+  },
+  {
+   "id": "chunk_4_-1",
+   "ix": 4,
+   "iy": -1,
+   "bounds": [
+    4000.0,
+    -1000.0,
+    5000.0,
+    0.0
+   ],
+   "building_faces": 583,
+   "road_faces": 3740,
+   "glb": "chunk_4_-1.glb",
+   "building_lines": "chunk_4_-1.bld.lines.bin",
+   "building_line_segments": 1481,
+   "road_lines": "chunk_4_-1.road.lines.bin",
+   "road_line_segments": 3398
+  },
+  {
+   "id": "chunk_4_0",
+   "ix": 4,
+   "iy": 0,
+   "bounds": [
+    4000.0,
+    0.0,
+    5000.0,
+    1000.0
+   ],
+   "building_faces": 2598,
+   "road_faces": 15372,
+   "glb": "chunk_4_0.glb",
+   "building_lines": "chunk_4_0.bld.lines.bin",
+   "building_line_segments": 6701,
+   "road_lines": "chunk_4_0.road.lines.bin",
+   "road_line_segments": 13006
+  },
+  {
+   "id": "chunk_4_1",
+   "ix": 4,
+   "iy": 1,
+   "bounds": [
+    4000.0,
+    1000.0,
+    5000.0,
+    2000.0
+   ],
+   "building_faces": 79,
+   "road_faces": 6419,
+   "glb": "chunk_4_1.glb",
+   "building_lines": "chunk_4_1.bld.lines.bin",
+   "building_line_segments": 208,
+   "road_lines": "chunk_4_1.road.lines.bin",
+   "road_line_segments": 6328
+  },
+  {
+   "id": "chunk_4_2",
+   "ix": 4,
+   "iy": 2,
+   "bounds": [
+    4000.0,
+    2000.0,
+    5000.0,
+    3000.0
+   ],
+   "building_faces": 283,
+   "road_faces": 1670,
+   "glb": "chunk_4_2.glb",
+   "building_lines": "chunk_4_2.bld.lines.bin",
+   "building_line_segments": 767,
+   "road_lines": "chunk_4_2.road.lines.bin",
+   "road_line_segments": 1667
+  },
+  {
+   "id": "chunk_4_3",
+   "ix": 4,
+   "iy": 3,
+   "bounds": [
+    4000.0,
+    3000.0,
+    5000.0,
+    4000.0
+   ],
+   "building_faces": 0,
+   "road_faces": 0
+  }
+ ]
+}
