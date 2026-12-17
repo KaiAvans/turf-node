@@ -22,6 +22,7 @@
  "lod_far": "1.2",
  "near_radius_m": 1500.0,
  "terrain_median_nap": 3.046667475382486,
+ "buildings": "buildings.json",
  "chunks": [
   {
    "id": "chunk_-5_-4",
